@@ -8,8 +8,8 @@ All people, organizations, places, incidents, devices, and reports are fictional
 
 | Folder | Prefix | Description |
 |---|---|---|
-| `Notional IED Network Data/` | `atn_synthetic_` | 15 CSV tables linking incidents, devices, components, forensic observations, reports, evidence, claims, and network relationships with full provenance. Start with the README PDF in `READ ME/`. |
-| `Notional Intelligence Operation Data/` | `meu_training_` | 20 CSV tables covering missions, courses of action, indicators, intelligence reports, collection assets, tasks, assessments, and doctrine passages. Start with the builder guide PDF in `README/`. |
+| `notional_ied_network_data/` | `atn_synthetic_` | 15 CSV tables linking incidents, devices, components, forensic observations, reports, evidence, claims, and network relationships with full provenance. Start with the README PDF in `readme/`. |
+| `notional_intelligence_operation_data/` | `meu_training_` | 20 CSV tables covering missions, courses of action, indicators, intelligence reports, collection assets, tasks, assessments, and doctrine passages. Start with the builder guide PDF in `readme/`. |
 
 ## Doctrine sources
 
@@ -26,7 +26,7 @@ The `source_authority` column marks each row. Columns such as `media_item_rid` a
 
 ```python
 import pandas as pd
-incidents = pd.read_csv("Notional IED Network Data/Data/atn_synthetic_incidents.csv")
+incidents = pd.read_csv("notional_ied_network_data/data/atn_synthetic_incidents.csv")
 ```
 
 ## License
