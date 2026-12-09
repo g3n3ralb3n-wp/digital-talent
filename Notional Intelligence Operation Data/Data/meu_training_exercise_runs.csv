@@ -1,0 +1,2 @@
+﻿exercise_run_id,scenario_version_id,display_name,learner_role,learner_display_name,instructor_display_name,status,current_phase,scenario_time,started_at,completed_at,selected_branch,current_inject_sequence
+demo-run-001,green-harbor-v0-3,Green Harbor Demonstration Run,MEU_S2_WATCH_OFFICER,Demo Learner,,READY,SHIFT_CHANGE,2027-03-18T03:00:00Z,,,PRIMARY,0

@@ -1,0 +1,2 @@
+﻿evidence_evaluation_id,scenario_version_id,exercise_run_id,assessment_id,report_id,observation_id,coa_id,relationship,weight,learner_rationale,created_at
+evidence-prior-001,green-harbor-v0-3,demo-run-001,assessment-prior-001,,,coa-001,NEUTRAL,1,Prior watch found no released evidence of a material deviation from baseline.,2027-03-18T02:45:00Z

@@ -1,0 +1,2 @@
+﻿collection_result_id,scenario_version_id,exercise_run_id,mission_task_id,tasking_request_id,requirement_id,report_id,received_at,status,satisfaction_level,summary,visibility_role,release_status
+result-001,green-harbor-v0-3,demo-run-001,task-isr-south-001,taskreq-001,req-001,rpt-009,2027-03-18T05:35:00Z,STAGED,PARTIAL,Collection supports partial SAM displacement and associated support activity but does not confirm full readiness.,INSTRUCTOR,STAGED

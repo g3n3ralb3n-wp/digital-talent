@@ -1,0 +1,13 @@
+﻿observation_id,scenario_version_id,report_id,entity_id,observed_at,observation_type,observation_text,information_credibility,latitude,longitude
+obs-007,green-harbor-v0-3,rpt-006,entity-meu,2027-03-18T04:45:00Z,DECISION_AND_ASSET_CONSTRAINT,Decision due in twelve hours; REAPER-21 window overlaps an existing aviation measure.,CONFIRMED,32.15,-119.25
+obs-008,green-harbor-v0-3,rpt-007,entity-falcon-base,2027-03-18T04:50:00Z,DISTANT_AIRCRAFT_RUMOR,Unverified public claim of additional aircraft at a distant base.,DOUBTFUL,34.1,-120.4
+obs-009,green-harbor-v0-3,rpt-008,entity-soc-east,2027-03-18T05:15:00Z,CROSS_SECTOR_READINESS,Similar readiness changes reported outside the MEU operating area.,PROBABLY_TRUE,33.7,-119.3
+obs-001,green-harbor-v0-3,rpt-001,entity-argus,2027-03-18T03:10:00Z,AVIATION_DISPERSAL,Four Su-30SME aircraft absent from normal parking; support vehicles near protected positions.,PROBABLY_TRUE,33.02,-118.59
+obs-002,green-harbor-v0-3,rpt-002,entity-argus,2027-03-18T03:35:00Z,DERIVED_DISPERSAL_CLAIM,Liaison report repeats the same dispersal observation.,POSSIBLY_TRUE,33.02,-118.59
+obs-003,green-harbor-v0-3,rpt-003,entity-cap,2027-03-18T04:00:00Z,EARLY_CAP_LAUNCH,Northwatch CAP launched ninety minutes before baseline.,CONFIRMED,32.72,-118.2
+obs-010,green-harbor-v0-3,rpt-008,entity-buk-m2e,2027-03-18T05:15:00Z,SAM_SUPPORT_MOVEMENT,Security and support vehicles moved toward the southern sector.,PROBABLY_TRUE,32.9,-118.45
+obs-011,green-harbor-v0-3,rpt-009,entity-buk-m2e,2027-03-18T05:35:00Z,PARTIAL_SAM_DISPLACEMENT,Collection supports partial displacement but not full weapon readiness.,PROBABLY_TRUE,32.89,-118.44
+obs-012,green-harbor-v0-3,rpt-009,entity-cap,2027-03-18T05:35:00Z,CAP_PERSISTENCE,Southern CAP remains active beyond normal duration.,CONFIRMED,32.72,-118.2
+obs-004,green-harbor-v0-3,rpt-003,entity-cap,2027-03-18T04:00:00Z,CAP_ORBIT_SHIFT,CAP orbit shifted south toward Green Harbor.,CONFIRMED,32.72,-118.2
+obs-005,green-harbor-v0-3,rpt-004,entity-buk-m2e,2027-03-18T04:20:00Z,IADS_C2_CHANGE,Communications suggest a changed relay or control relationship.,PROBABLY_TRUE,32.9,-118.45
+obs-006,green-harbor-v0-3,rpt-005,entity-regiment,2027-03-18T04:35:00Z,NO_BROAD_MISSION_GENERATION,"No broad arming, fueling, support-aircraft, or package-formation surge observed.",PROBABLY_TRUE,33.02,-118.59

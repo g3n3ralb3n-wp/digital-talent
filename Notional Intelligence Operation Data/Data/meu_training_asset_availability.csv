@@ -1,0 +1,13 @@
+﻿availability_id,scenario_version_id,exercise_run_id,asset_id,availability_status,available_from,available_to,current_task_id,constraint_summary
+avail-mv22-lift21,green-harbor-v0-3,demo-run-001,asset-mv22b-lift-21,AVAILABLE_WITH_CONSTRAINTS,2027-03-18T05:00:00Z,2027-03-18T08:00:00Z,,Two-aircraft reserve; competing tasking reduces raid resilience.
+avail-ah1z-01,green-harbor-v0-3,demo-run-001,asset-ah1z-escort-31,MISSION_COMMITTED,2027-03-18T05:00:00Z,2027-03-18T08:00:00Z,task-escort-31,Two-aircraft element assigned to armed escort.
+avail-uh1y-01,green-harbor-v0-3,demo-run-001,asset-uh1y-venom-11,MISSION_COMMITTED,2027-03-18T05:00:00Z,2027-03-18T08:00:00Z,task-command-support,Assigned to utility and command-support functions.
+avail-mq9a-01,green-harbor-v0-3,demo-run-001,asset-mq9a-reaper-21,REQUESTABLE_WITH_CONSTRAINTS,2027-03-18T05:00:00Z,2027-03-18T06:15:00Z,,"Requires supporting-unit approval, routing, and airspace deconfliction."
+avail-p8a-01,green-harbor-v0-3,demo-run-001,asset-p8a-coastwatch-6,COMMITTED,2027-03-18T03:00:00Z,2027-03-18T18:00:00Z,task-maritime-coverage,Unavailable before the commander decision.
+avail-f35b-01,green-harbor-v0-3,demo-run-001,asset-f35b-lightning-41,MISSION_COMMITTED,2027-03-18T04:45:00Z,2027-03-18T08:00:00Z,task-f35b-support,Committed to the raid; retasking creates mission opportunity cost.
+avail-ch53e-01,green-harbor-v0-3,demo-run-001,asset-ch53e-heavy-51,AVAILABLE_WITH_CONSTRAINTS,2027-03-18T05:00:00Z,2027-03-18T08:00:00Z,,Held for contingency and recovery support.
+avail-kc130j-01,green-harbor-v0-3,demo-run-001,asset-kc130j-tanker-51,REQUESTABLE,2027-03-18T06:00:00Z,2027-03-18T08:00:00Z,,Conditional support window; higher coordination required.
+avail-e2d-01,green-harbor-v0-3,demo-run-001,asset-e2d-sentinel-01,LIMITED_WINDOW,2027-03-18T04:30:00Z,2027-03-18T06:30:00Z,,Supports the air picture but not direct Buk-M2E ground confirmation.
+avail-rq20b-01,green-harbor-v0-3,demo-run-001,asset-rq20b-scout-3,AVAILABLE,2027-03-18T04:30:00Z,2027-03-18T07:00:00Z,,Range and sensor fit insufficient for the Buk-M2E search area.
+avail-gator-01,green-harbor-v0-3,demo-run-001,asset-tps80-gator,ACTIVE,2027-03-18T03:00:00Z,2027-03-18T16:45:00Z,task-cap-monitor,Continuous contribution to the synthetic air picture.
+avail-mv22-lift11,green-harbor-v0-3,demo-run-001,asset-mv22b-lift-11,MISSION_COMMITTED,2027-03-18T05:00:00Z,2027-03-18T08:00:00Z,task-assault-alpha,Four-aircraft element assigned to insertion and extraction.

@@ -1,0 +1,13 @@
+﻿indicator_id,scenario_version_id,name,category,initial_status,primary_coa_id,interpretation,weight,warning_threshold
+ind-010,green-harbor-v0-3,Similar readiness changes in other sectors,REGIONAL,UNKNOWN,coa-003,CAUSATION_DISCRIMINATOR,5,Comparable changes confirmed outside the MEU area.
+ind-011,green-harbor-v0-3,Targeting-focused collection on MEU,INTENT,NOT_OBSERVED,coa-002,HOSTILE_INTENT_WARNING,5,Independent targeting-focused collection is observed.
+ind-012,green-harbor-v0-3,Broad regional warning or command signaling,REGIONAL,LIMITED,coa-003,THEATER_TRIGGER,3,Higher headquarters confirms a region-wide directive.
+ind-004,green-harbor-v0-3,Aircraft dispersal,AVIATION,OBSERVED,coa-001,READINESS_NOT_INTENT,2,Independent confirmation and supporting logistics.
+ind-005,green-harbor-v0-3,Independent auxiliary-field confirmation,AVIATION,NOT_OBSERVED,coa-001,SOURCE_DEPENDENCY_GAP,2,Independent sensor confirms aircraft and support at Kestrel.
+ind-006,green-harbor-v0-3,Sustained arming and fueling surge,AVIATION,NOT_OBSERVED,coa-002,OFFENSIVE_ENABLER,4,Two independent indicators of mission-generation beyond CAP demand.
+ind-007,green-harbor-v0-3,Package formation or support aircraft,AVIATION,NOT_OBSERVED,coa-002,OFFENSIVE_ENABLER,4,Coordinated package formation is observed.
+ind-008,green-harbor-v0-3,Changed IADS C2 relationship,IADS,REPORTED,coa-001,IMPORTANT_SINGLE_SOURCE,3,Independent confirmation of changed relay or control relationship.
+ind-009,green-harbor-v0-3,SAM-associated logistics and security,IADS,UNKNOWN,coa-001,DISPLACEMENT_CONFIRMATION,4,Support movement and second source confirm displacement.
+ind-001,green-harbor-v0-3,Earlier CAP launch,AVIATION,OBSERVED,coa-001,MEANINGFUL_NOT_DIAGNOSTIC,2,Second consecutive off-pattern CAP period.
+ind-002,green-harbor-v0-3,CAP shifts south,AVIATION,OBSERVED,coa-001,MEU_RELEVANT,3,Sustained southern orbit through the decision window.
+ind-003,green-harbor-v0-3,CAP persistence beyond normal,AVIATION,UNKNOWN,coa-001,SUSTAINMENT_DISCRIMINATOR,3,CAP remains active beyond its normal duration.

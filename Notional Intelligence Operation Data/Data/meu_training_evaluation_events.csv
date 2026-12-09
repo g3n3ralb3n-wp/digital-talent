@@ -1,0 +1,2 @@
+﻿evaluation_event_id,scenario_version_id,exercise_run_id,event_time,actor_role,event_type,object_type,object_id,rubric_dimension,event_summary,score,is_ai_generated
+eval-event-001,green-harbor-v0-3,demo-run-001,2027-03-18T03:00:00Z,SYSTEM,RUN_READY,EXERCISE_RUN,demo-run-001,,Demonstration run initialized with baseline content and no instructor assigned.,,false

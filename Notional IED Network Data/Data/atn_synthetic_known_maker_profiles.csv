@@ -1,0 +1,10 @@
+﻿maker_profile_id,scenario_id,network_node_id,profile_name,known_status,active_from,active_to,signature_summary,baseline_confidence,source_evidence_id
+MAKER-001,SCN-ATN-PILOT-001,NODE-0001,DEMO MAKER PROFILE 01,REFERENCE_ONLY,2023-01-11T08:00:00Z,,High-level abstract signature profile using categorical tokens; no construction guidance.,0.585,EVID-00637
+MAKER-002,SCN-ATN-PILOT-001,NODE-0002,DEMO MAKER PROFILE 02,REFERENCE_ONLY,2023-01-21T08:00:00Z,,High-level abstract signature profile using categorical tokens; no construction guidance.,0.62,EVID-00638
+MAKER-003,SCN-ATN-PILOT-001,NODE-0003,DEMO MAKER PROFILE 03,REFERENCE_ONLY,2023-01-31T08:00:00Z,,High-level abstract signature profile using categorical tokens; no construction guidance.,0.655,EVID-00639
+MAKER-004,SCN-ATN-PILOT-001,NODE-0004,DEMO MAKER PROFILE 04,REFERENCE_ONLY,2023-02-10T08:00:00Z,,High-level abstract signature profile using categorical tokens; no construction guidance.,0.69,EVID-00640
+MAKER-005,SCN-ATN-PILOT-001,NODE-0005,DEMO MAKER PROFILE 05,REFERENCE_ONLY,2023-02-20T08:00:00Z,,High-level abstract signature profile using categorical tokens; no construction guidance.,0.725,EVID-00641
+MAKER-006,SCN-ATN-PILOT-001,NODE-0006,DEMO MAKER PROFILE 06,REFERENCE_ONLY,2023-03-02T08:00:00Z,,High-level abstract signature profile using categorical tokens; no construction guidance.,0.76,EVID-00642
+MAKER-007,SCN-ATN-PILOT-001,NODE-0007,DEMO MAKER PROFILE 07,REFERENCE_ONLY,2023-03-12T08:00:00Z,,High-level abstract signature profile using categorical tokens; no construction guidance.,0.795,EVID-00643
+MAKER-008,SCN-ATN-PILOT-001,,DEMO MAKER PROFILE 08,REFERENCE_ONLY,2023-03-22T08:00:00Z,2024-10-27T08:00:00Z,High-level abstract signature profile using categorical tokens; no construction guidance.,0.83,EVID-00644
+MAKER-009,SCN-ATN-PILOT-001,,DEMO MAKER PROFILE 09,REFERENCE_ONLY,2023-04-01T08:00:00Z,2024-10-27T08:00:00Z,High-level abstract signature profile using categorical tokens; no construction guidance.,0.865,EVID-00645

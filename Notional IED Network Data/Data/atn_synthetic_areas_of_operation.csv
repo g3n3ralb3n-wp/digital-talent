@@ -1,0 +1,6 @@
+﻿ao_id,scenario_id,ao_name,parent_ao_id,center_latitude,center_longitude,bbox_north,bbox_south,bbox_east,bbox_west,operational_priority,description,synthetic_disclaimer
+AO-001,SCN-ATN-PILOT-001,DEMO AO A,,-22.0,71.0,-20.0,-24.0,73.0,69.0,ROUTINE,Fictional demonstration operating area 1 on an abstract synthetic map grid.,Fully fictional demonstration geography and context; not for operational use.
+AO-002,SCN-ATN-PILOT-001,DEMO AO B,,-14.0,82.0,-12.0,-16.0,84.0,80.0,ELEVATED,Fictional demonstration operating area 2 on an abstract synthetic map grid.,Fully fictional demonstration geography and context; not for operational use.
+AO-003,SCN-ATN-PILOT-001,DEMO AO C,,-6.0,93.0,-4.0,-8.0,95.0,91.0,FOCUSED,Fictional demonstration operating area 3 on an abstract synthetic map grid.,Fully fictional demonstration geography and context; not for operational use.
+AO-004,SCN-ATN-PILOT-001,DEMO AO D,,2.0,104.0,4.0,0.0,106.0,102.0,ROUTINE,Fictional demonstration operating area 4 on an abstract synthetic map grid.,Fully fictional demonstration geography and context; not for operational use.
+AO-005,SCN-ATN-PILOT-001,DEMO AO E,,10.0,115.0,12.0,8.0,117.0,113.0,ELEVATED,Fictional demonstration operating area 5 on an abstract synthetic map grid.,Fully fictional demonstration geography and context; not for operational use.
